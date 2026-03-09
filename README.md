@@ -1,0 +1,2 @@
+# diversos
+Armazenar scripts diversos
